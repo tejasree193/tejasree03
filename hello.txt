@@ -1,1 +1,35 @@
 this is my first file
+name: Python Test
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Run test
+        run: python main.py
+
+git init
+git remote -v
+git config --global user.name
+git config --global user.mail
+git remote add origin "url"
+mkdir .github
+cd .github
+mkdir workflow
+cd workflows
+gii.yml
+cd ..
+git add .
+git commit -m "hi"
+git branch -m main
+git push -u origin main
